@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "project": "YOUR_PROJECT",
+  "episode": "YOUR_EPISODE",
+  "mediaMode": "local-no-metered",
+  "characters": [
+    {
+      "id": "actor_a",
+      "version": "UNAPPROVED"
+    },
+    {
+      "id": "actor_b",
+      "version": "UNAPPROVED"
+    }
+  ],
+  "gates": {
+    "story": {
+      "status": "pending"
+    },
+    "authenticity": {
+      "status": "pending"
+    },
+    "character": {
+      "status": "pending"
+    },
+    "voice": {
+      "status": "pending"
+    },
+    "motion": {
+      "status": "pending"
+    },
+    "production": {
+      "status": "pending"
+    },
+    "finalQa": {
+      "status": "pending"
+    },
+    "publish": {
+      "status": "pending"
+    }
+  },
+  "requireAuthenticity": false,
+  "assets": [],
+  "shots": []
+}
